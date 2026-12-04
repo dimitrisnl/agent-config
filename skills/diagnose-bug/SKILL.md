@@ -8,6 +8,7 @@ description: Reproduce reported failures, investigate their cause, and verify fi
 - A request to diagnose or explain does not authorize a fix. Investigate and report; edit only when the requested scope includes it.
 - Establish expected behavior, the actual symptom, and triggering conditions. Inspect available evidence before asking for missing information.
 - Confirm you are testing the correct application, version, and checkout. Follow the configured worktree rules before editing.
+- If diagnosis needs a browser, follow the configured browser instructions for tool choice, approval, and local access.
 - Reproduce the actual failure with the smallest reliable check, without losing the original scenario. A successful request or absence of errors does not prove the output or state is correct.
 - If direct reproduction is unavailable, use user-run steps or redacted evidence. Distinguish user-reported results from checks you ran. Explain missing evidence rather than making speculative changes; continue useful read-only investigation.
 - Separate observations from hypotheses. Use targeted checks to distinguish plausible causes; scale investigation to the uncertainty.
